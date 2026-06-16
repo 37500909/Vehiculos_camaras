@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.1+cu121
+torchvision==0.18.1+cu121
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
+sqlalchemy==2.0.31
+ultralytics==8.2.32
+easyocr==1.7.1
+opencv-python==4.10.0.84
+numpy==1.26.4
+websockets==12.0
+python-multipart==0.0.9
